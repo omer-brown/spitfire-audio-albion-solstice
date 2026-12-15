@@ -71,3 +71,4 @@ Yes. Starting with 2026.3, the engine follows host tempo changes live, and patte
 Spitfire Audio Albion Solstice is a product of Spitfire Audio Holdings Ltd. Kontakt, Komplete Kontrol, Maschine, VST3, and AAX are trademarks of their respective owners. This page is an informational release-notes body and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:c16c969729 -->
+
